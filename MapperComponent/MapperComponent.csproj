@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ApplicationComponent\ApplicationComponent.csproj" />
+    <ProjectReference Include="..\DomainComponent\DomainComponent.csproj" />
+    <ProjectReference Include="..\RepositoryComponent\RepositoryComponent.csproj" />
+  </ItemGroup>
+
+</Project>
